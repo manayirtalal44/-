@@ -196,7 +196,6 @@ flowchart TD
 |---|---|
 | `README.md` | توثيق المشروع |
 | `capstone.html` | ملف المشروع الختامي |
-| `my_productivity_kit.xlsx` | حقيبة الإنتاجية |
 
 ## 14. رابط أكاديمية سدايا
 
